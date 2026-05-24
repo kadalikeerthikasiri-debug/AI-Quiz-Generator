@@ -1,0 +1,20 @@
+easy|What does CPU stand for?|A) Central Process Unit|B) Central Processing Unit|C) Computer Personal Unit|D) Control Processing Unit|B
+easy|What is Python?|A) Snake|B) Mobile App|C) Programming Language|D) Website|C
+easy|Which device is used to type?|A) Monitor|B) Keyboard|C) Mouse|D) CPU|B
+easy|Which device shows output?|A) Monitor|B) CPU|C) RAM|D) Keyboard|A
+easy|Which is an operating system?|A) Windows|B) Keyboard|C) Mouse|D) CPU|A
+easy|What does RAM stand for?|A) Random Access Memory|B) Rapid Access Memory|C) Read Access Memory|D) Run Access Memory|A
+
+medium|Which language is used for web pages?|A) Python|B) HTML|C) Java|D) C++|B
+medium|What does HTML stand for?|A) Hyper Text Makeup Language|B) Hyper Text Markup Language|C) High Text Machine Language|D) Hyper Transfer Markup Language|B
+medium|Which of these is a programming language?|A) Python|B) Monitor|C) Keyboard|D) Printer|A
+medium|What is the full form of USB?|A) Universal Serial Bus|B) United System Board|C) Universal System Backup|D) User Serial Board|A
+medium|Which company developed Windows?|A) Google|B) Apple|C) Microsoft|D) IBM|C
+medium|Which part of computer stores data permanently?|A) RAM|B) Hard Disk|C) CPU|D) Keyboard|B
+
+hard|What is AI?|A) Artificial Intelligence|B) Automatic Internet|C) Artificial Internet|D) Auto Intelligence|A
+hard|Which of the following is a database?|A) MySQL|B) Chrome|C) Windows|D) Monitor|A
+hard|Which symbol is used for comments in Python?|A) //|B) <!-- -->|C) #|D) **|C
+hard|Which keyword is used to define a function in Python?|A) function|B) define|C) def|D) func|C
+hard|Which data type stores True or False?|A) Integer|B) Boolean|C) String|D) Float|B
+hard|Which loop is used when number of iterations is known?|A) while|B) do-while|C) for|D) switch|C
